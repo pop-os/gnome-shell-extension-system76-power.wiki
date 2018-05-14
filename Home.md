@@ -68,10 +68,10 @@ _______________________________________________________________
 We should display an infobar in the Display settings to let users know about the requirement of NVIDIA for external displays, plus to give them an easy way to switch from the settings:
 
 ```
-_______________________________________________________________________________________________________________
-|                                                                                                             |
+________________________________________________________________________________________________________________
+|                                                                                                              |
 | Using external displays requires switching to NVIDIA graphics and restarting your device. `Switch to NVIDIA` |
-|_____________________________________________________________________________________________________________|
+|______________________________________________________________________________________________________________|
 ```
 
 # Picker/next reboot
