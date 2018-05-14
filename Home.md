@@ -4,27 +4,27 @@ Should be styled like a default GNOME Shell dialog; i.e. see the Shutdown dialog
 Icon should be `system-restart-symbolic`.
 
 ```
-___________________________________________________________________________
-|                                                                         |
-|  ICON  **Restart to Switch to NVIDIA**                                  |
-|  ICON                                                                   |
-|        Switching to NVIDIA graphics requires closing all open apps and  |
-|        restarting your device.                                          |
-|                                                                         |
-|                                          `Cancel` `Restart and Switch`  |
-|_________________________________________________________________________|
+_____________________________________________________________________
+|                                                                   |
+|  ICON  **Restart to Switch to NVIDIA**                            |
+|  ICON                                                             |
+|        Switching to NVIDIA graphics will close all open apps and  |
+|        restart your device.                                       |
+|                                                                   |
+|                                    `Cancel` `Restart and Switch`  |
+|___________________________________________________________________|
 ```
 
 ```
-__________________________________________________________________________
-|                                                                        |
-|  ICON  **Restart to Switch to Intel**                                  |
-|  ICON                                                                  |
-|        Switching to Intel graphics requires closing all open apps and  |
-|        restarting your device.                                         |
-|                                                                        |
-|                                         `Cancel` `Restart and Switch`  |
-|________________________________________________________________________|
+____________________________________________________________________
+|                                                                  |
+|  ICON  **Restart to Switch to Intel**                            |
+|  ICON                                                            |
+|        Switching to Intel graphics will close all open apps and  |
+|        restart your device.                                      |
+|                                                                  |
+|                                   `Cancel` `Restart and Switch`  |
+|__________________________________________________________________|
 ```
 
 # If we can detect display plugging/unplugging
