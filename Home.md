@@ -70,7 +70,7 @@ We should display an infobar in the Display settings to let users know about the
 ```
 _______________________________________________________________________________________________________________
 |                                                                                                             |
-| Using external displays requires switching to NVIDIA graphics and restarting this device `Switch to NVIDIA` |
+| Using external displays requires switching to NVIDIA graphics and restarting your device. `Switch to NVIDIA` |
 |_____________________________________________________________________________________________________________|
 ```
 
