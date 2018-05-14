@@ -48,7 +48,7 @@ If possible, we should pack a loading spinner into the icon position.
 ```
 ________________________________________________________________
 |                                                              |
-|  ICON  **Preparing to Switch to NVIDIA graphics…**           |
+|  ICON  **Preparing to Switch to NVIDIA Graphics…**           |
 |  ICON                                                        |
 |        NVIDIA graphics will be enabled on the next restart.  |
 |______________________________________________________________|
@@ -57,7 +57,7 @@ ________________________________________________________________
 ```
 _______________________________________________________________
 |                                                             |
-|  ICON  **Preparing to Switch to Intel graphics…**           |
+|  ICON  **Preparing to Switch to Intel Graphics…**           |
 |  ICON                                                       |
 |        Intel graphics will be enabled on the next restart.  |
 |_____________________________________________________________|
@@ -112,7 +112,7 @@ ___________________________________________
 |   · Intel Graphics                      |
 |                                         |
 |     NVIDIA Graphics                     |
-|     _Will be enabled on next restart_   | ← Show in lighter-color, possibly italic
+|     _Will be enabled on next restart._  | ← Show in lighter-color, possibly italic
 |_________________________________________|   when a GPU has been selected, but the
 |                                         |   device has not been restarted. Part of
 |     Power Settings                      |   the same menu item.
