@@ -110,6 +110,29 @@ ___________________________________________
 |     Battery Saver                       |
 |_________________________________________|
 |                                         |
+|     Intel Graphics                      |
+|     _Disables external displays.        | ← Show in lighter-color, possibly italic
+|     Requires restart._                  |   to let the user know this will require
+|                                         |   restarting their device. Part of the
+|   · NVIDIA Graphics                     |   same menu item.
+|_________________________________________|
+|                                         |
+|     Power Settings                      |
+|_________________________________________|
+```
+
+```
+___________________________________________
+|                                         |
+|  B  4:20 Remaining (76%)                |
+|                                         |
+|   · High Performance                    |
+|                                         |
+|     Balanced                            |
+|                                         |
+|     Battery Saver                       |
+|_________________________________________|
+|                                         |
 |   · Intel Graphics                      |
 |                                         |
 |     NVIDIA Graphics                     |
