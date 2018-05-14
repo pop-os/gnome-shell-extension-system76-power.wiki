@@ -9,7 +9,7 @@ _____________________________________________________________________
 |  ICON  **Restart to Switch to NVIDIA**                            |
 |  ICON                                                             |
 |        Switching to NVIDIA graphics will close all open apps and  |
-|        restart your device. You will lose any unsaved work.       |
+|        restart your device. You may lose any unsaved work.        |
 |                                                                   |
 |                                    `Cancel` `Restart and Switch`  |
 |___________________________________________________________________|
@@ -21,7 +21,7 @@ ____________________________________________________________________
 |  ICON  **Restart to Switch to Intel**                            |
 |  ICON                                                            |
 |        Switching to Intel graphics will close all open apps and  |
-|        restart your device. You will lose any unsaved work.      |
+|        restart your device. You may lose any unsaved work.       |
 |                                                                  |
 |                                   `Cancel` `Restart and Switch`  |
 |__________________________________________________________________|
