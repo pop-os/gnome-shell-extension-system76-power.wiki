@@ -89,10 +89,11 @@ ___________________________________________
 |   · Intel Graphics                      |
 |                                         |
 |     NVIDIA Graphics                     |
-|     _Requires restart_                  | ← Show in lighter-color, possibly italic
-|_________________________________________|   to let the user know this will require
-|                                         |   restarting their device. Part of the
-|     Power Settings                      |   same menu item.
+|     _Enable for external displays.      | ← Show in lighter-color, possibly italic
+|     Requires restart._                  |   to let the user know this will require
+|_________________________________________|   restarting their device. Part of the
+|                                         |   same menu item.
+|     Power Settings                      |
 |_________________________________________|
 ```
 
