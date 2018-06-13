@@ -12,57 +12,6 @@ _________________________________________________________________________
 |_______________________________________________________________________|
 ```
 
-# "Switching" dialog
-
-If possible, we should pack a loading spinner into the icon position.
-
-```
-________________________________________________________________
-|                                                              |
-|  ICON  **Preparing to Switch to NVIDIA Graphics…**           |
-|  ICON                                                        |
-|        NVIDIA graphics will be enabled on the next restart.  |
-|______________________________________________________________|
-```
-
-```
-_______________________________________________________________
-|                                                             |
-|  ICON  **Preparing to Switch to Intel Graphics…**           |
-|  ICON                                                       |
-|        Intel graphics will be enabled on the next restart.  |
-|_____________________________________________________________|
-```
-
-# User-triggered "switch" dialog
-
-Should be styled like a default GNOME Shell dialog; i.e. see the Shutdown dialog.
-Icon should be `system-restart-symbolic`.
-
-```
-_____________________________________________________________________
-|                                                                   |
-|  ICON  **Restart to Switch to NVIDIA**                            |
-|  ICON                                                             |
-|        Switching to NVIDIA graphics will close all open apps and  |
-|        restart your device. You may lose any unsaved work.        |
-|                                                                   |
-|                                    `Cancel` `Restart and Switch`  |
-|___________________________________________________________________|
-```
-
-```
-____________________________________________________________________
-|                                                                  |
-|  ICON  **Restart to Switch to Intel**                            |
-|  ICON                                                            |
-|        Switching to Intel graphics will close all open apps and  |
-|        restart your device. You may lose any unsaved work.       |
-|                                                                  |
-|                                   `Cancel` `Restart and Switch`  |
-|__________________________________________________________________|
-```
-
 # Picker menu/next reboot
 ```
 ___________________________________________
@@ -130,6 +79,56 @@ ___________________________________________
 |                                         |   device has not been restarted. Part of
 |     Power Settings                      |   the same menu item.
 |_________________________________________|
+```
+
+# "Preparing to Switch" dialog
+
+Shown after the user picks an item in the power profile picker or in the hotplug dialog. If possible, we should pack a loading spinner into the icon position.
+
+```
+________________________________________________________________
+|                                                              |
+|  ICON  **Preparing to Switch to NVIDIA Graphics…**           |
+|  ICON                                                        |
+|        NVIDIA graphics will be enabled on the next restart.  |
+|______________________________________________________________|
+```
+
+```
+_______________________________________________________________
+|                                                             |
+|  ICON  **Preparing to Switch to Intel Graphics…**           |
+|  ICON                                                       |
+|        Intel graphics will be enabled on the next restart.  |
+|_____________________________________________________________|
+```
+
+# "Restart to Switch" dialog
+
+Shown immediately after the "Preparing to Switch" dialog. Should be styled like a default GNOME Shell dialog; i.e. see the Shutdown dialog. Icon should be `system-restart-symbolic`. Ideally this restarts directly and does not trigger yet-another dialog.
+
+```
+_____________________________________________________________________
+|                                                                   |
+|  ICON  **Restart to Switch to NVIDIA**                            |
+|  ICON                                                             |
+|        Switching to NVIDIA graphics will close all open apps and  |
+|        restart your device. You may lose any unsaved work.        |
+|                                                                   |
+|                             `Restart Later` `Restart and Switch`  |
+|___________________________________________________________________|
+```
+
+```
+____________________________________________________________________
+|                                                                  |
+|  ICON  **Restart to Switch to Intel**                            |
+|  ICON                                                            |
+|        Switching to Intel graphics will close all open apps and  |
+|        restart your device. You may lose any unsaved work.       |
+|                                                                  |
+|                            `Restart Later` `Restart and Switch`  |
+|__________________________________________________________________|
 ```
 
 # Deferred
